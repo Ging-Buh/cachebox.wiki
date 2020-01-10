@@ -1,4 +1,4 @@
-![](https://github.com/Ging-Buh/cachebox/blob/master/SkinPacker/cb.png)# Welcome to Cachebox!
+![](https://github.com/Ging-Buh/cachebox/blob/master/SkinPacker/cb.png) # Welcome to Cachebox!
 Cachebox is the geocaching program.
 It is open source, mainly on github and sourceforge and is created by volunteers.
 
