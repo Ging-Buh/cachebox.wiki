@@ -1,0 +1,8 @@
+# Getting the API key
+
+is automatically called on first start:
+![API-Key-0](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/API-Key-0.jpg)
+
+![API-Key-1](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/API-Key-1.jpg)
+
+![API-Key-2](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/API-Key-2.jpg)
