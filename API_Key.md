@@ -8,3 +8,5 @@ is automatically called on first start:
 Login with your name and password
 
 ![API-Key-2](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/API-Key-2.jpg)
+and agree.
+After that, a key is save in the CacheBox configuration database.
