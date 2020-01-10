@@ -2,7 +2,7 @@
 
 ### [Installation](https://github.com/Ging-Buh/cachebox/wiki/Installation#installation)
 
-### First Start
+### [First Start](https://github.com/Ging-Buh/cachebox/wiki/Installation#FirstStart)
 
 ### Import
 
