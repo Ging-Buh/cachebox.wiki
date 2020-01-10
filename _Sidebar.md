@@ -1,10 +1,10 @@
 ### [Overview](https://github.com/Ging-Buh/cachebox/wiki#welcome-to-cachebox)
 
-Installation
+### Installation
 
-First Start
+### First Start
 
-Import
+### Import
 
-Offline Map
+### Offline Map
 
