@@ -4,6 +4,8 @@
 
 ### [First Start](https://github.com/Ging-Buh/cachebox/wiki/FirstStart#FirstStart)
 
+### [API key](https://github.com/Ging-Buh/cachebox/wiki/API_Key)
+
 ### Import
 
 ### Offline Map
