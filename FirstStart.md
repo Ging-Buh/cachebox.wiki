@@ -13,4 +13,4 @@ The description is very empty.
 Some time after clicking the middle bottom button.
 
 ![Erster-Start-5](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/Erster-Start-5.jpg)
-The foruth bottom button menu.
+The fourth bottom button menu.
