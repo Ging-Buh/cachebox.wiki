@@ -1,3 +1,1 @@
-![Installation-1](https://github.com/Ging-Buh/cachebox/Wiki/images/Installation-1.jpg)
-
-https://github.com/Ging-Buh/cachebox/wiki
+![Installation-1](https://github.com/Ging-Buh/cachebox/Doku/images/Installation-1.jpg)
