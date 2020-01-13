@@ -6,7 +6,7 @@
 
 ### [API key](https://github.com/Ging-Buh/cachebox/wiki/API_Key)
 
-### Import
+### [Import](https://github.com/Ging-Buh/cachebox/wiki/Import#Import)
 
 ### Offline Map
 
