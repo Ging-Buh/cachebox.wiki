@@ -6,5 +6,5 @@
 ### [[Live-map|Live-map#LiveMap]] [[Live-Karte|Live-map#LiveKarte]]
 ### [[Import|Import#Import]]
 ### [[Offline Map|Offline Map]]
-### [[Found a geocache|Logging]] [[Einen Geocache gefunden|Loggen]]
+### [[A cachefind|Logging]] [[Ein Cachefund|Loggen]]
 
