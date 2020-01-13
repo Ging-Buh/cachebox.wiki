@@ -19,7 +19,7 @@ Some time after clicking the middle bottom button.
 ![Erster-Start-5](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/Erster-Start-5.jpg)
 The fourth bottom button menu.
 
-Next you have to fill CacheBox with some geocache data. That will come from a [[gpx-file|gpx-file]] or using the Geocaching.com [[API|API_Key]] for import a pocketquery or one of the other imports from geocaching.com or from a [[GSAK Database|GsakDatabase]] or from a database created by WCB (which can import from CacheWolf).
+Next you have to fill CacheBox with some geocache data. That will come from a [[gpx-file|gpx-file]] or using the Geocaching.com [[API|API_Key]] for import a pocketquery or one of the other imports from geocaching.com or from a [[GSAK Database|GsakDatabase]] or from a database created by [[WCB|WCB]] (which can import from CacheWolf).
 
-Als nächste muss die CacheBox mit Daten gefüllt werden. Die kommen aus einer [[GPX-Datei|GPX-Datei]] oder über die Geocaching.com [[API|API_Key]] als sog. Pocketquery, Import über Position, Import über GCCode,... oder aus einer [[GSAK Datenbank|GsakDatenbank]] oder aus einer mit WCB erstellten Datenbank (die wiederum aus [CacheWolf](http://cachewolf.aldos.de) gefüllt sein kann).
+Als nächstes muss die CacheBox mit Daten gefüllt werden. Die kommen aus einer [[GPX-Datei|GPX-Datei]] oder über die Geocaching.com [[API|API_Key]] als sog. Pocketquery, Import über Position, Import über GCCode,... oder aus einer [[GSAK Datenbank|GsakDatenbank]] oder aus einer mit [[WCB|WCB]] erstellten Datenbank (die wiederum aus [CacheWolf](http://cachewolf.aldos.de) gefüllt sein kann).
 
