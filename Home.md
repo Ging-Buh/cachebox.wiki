@@ -28,6 +28,7 @@ Alle Programme verwenden eine identisch strukturierte Datenbank über SQLite (*.
 
 Wer auf dieser Webseite landet, hat vermutlich Cachebox aus dem Google Playstore installiert. Im Geoclub Forum stehen Anwender und Entwickler mit Rat und Tat zur Seite. Die Programme haben alle die Zertifizierung als autorisierte Entwickler für Geocaching Apps von Groundspeak.
 ![Geocaching_Authorized_Developer](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/Geocaching_Authorized_Developer.png)
+
 Cachebox ist das Werkzeug zum Geocachen.
 
 Es ist OpenSource, hauptsächlich auf github und sourceforge und wird von Freiwilligen erstellt.
