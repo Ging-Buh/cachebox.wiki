@@ -14,7 +14,7 @@ All programs use an identically structured database via SQLite (*.db3). On Windo
 Who lands on this website, has probably installed Cachebox from the Google Playstore. In the Geoclub Forum users and developers are on hand to help and advise. The programs all have certification as Groundspeak Authorized Developer for Geocaching Apps.
 
 # Willkommen bei Cachebox! ![](https://github.com/Ging-Buh/cachebox/blob/master/SkinPacker/cb.png)
-Cachebox ist das Geocachingprogramm.
+Cachebox ist das Werkzeug zum Geocachen.
 Es ist OpenSource, hauptsächlich auf github und sourceforge und wird von Freiwilligen erstellt.
 
 
@@ -29,20 +29,7 @@ Alle Programme verwenden eine identisch strukturierte Datenbank über SQLite (*.
 Wer auf dieser Webseite landet, hat vermutlich Cachebox aus dem Google Playstore installiert. Im Geoclub Forum stehen Anwender und Entwickler mit Rat und Tat zur Seite. Die Programme haben alle die Zertifizierung als autorisierte Entwickler für Geocaching Apps von Groundspeak.
 ![Geocaching_Authorized_Developer](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/Geocaching_Authorized_Developer.png)
 
-Cachebox ist das Werkzeug zum Geocachen.
-
-Es ist OpenSource, hauptsächlich auf github und sourceforge und wird von Freiwilligen erstellt.
-
-Cachebox läuft auf Smartphones mit Android kurz ACB (Cachebox Version 2).
-Wer noch ein WindowsMobile oder PDA hat, kann auch die Ursprungsversion verwenden, kurz CB (Cachebox Version 1).
-Auf einem Windows PC unterstützt eine zentrale Datenbank, die über WCB verwaltet wird, die mobilen Geräte und den Webserver CBS, der ACB mit Daten versorgt und Änderungen von unterwegs in die zentrale Datenbank zurücküberträgt. Mit DCB wird die Möglichkeit geschaffen auch mit linuxartigen Systemen zu arbeiten.
-Mit der Entwicklung von ACB in der Version 3, kurz ACB3, wird das Programm auch unter ios laufen.
-
-Alle Programme verwenden eine identisch strukturierte Datenbank über SQLite (*.db3). Auf Windows Systemen kann für Cachebox Version 1 auch noch die SQL Server Compact Edition (*.sdf) zum Einsatz kommen. WCB kann beide Datenbanktypen handhaben.
-
-Wer auf dieser Webseite landet, hat möglicherweise Cachebox aus dem Google Playstore installiert.
-Im Geoclub Forum stehen Anwender und Entwickler mit Rat und Tat zur Seite.
-Die Programme haben alle die Zertifizierung als autorisierte Entwickler für Geocaching Apps von Groundspeak. Daher sind einige Onlinefunktionen nur mit einer Premiummitgliedschaft sinnvoll einsetzbar.
+Daher sind einige Onlinefunktionen nur mit einer Premiummitgliedschaft sinnvoll einsetzbar.
 
 Funktionen:
 
