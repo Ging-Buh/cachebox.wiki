@@ -27,6 +27,7 @@ Mit der Entwicklung von ACB in der Version 3, kurz ACB3, soll das Programm auch 
 Alle Programme verwenden eine identisch strukturierte Datenbank über SQLite (*.db3). Auf Windows Systemen kann für Cachebox Version 1 auch noch die SQL Server Compact Edition (*.sdf) zum Einsatz kommen. WCB kann beide Datenbanktypen handhaben.
 
 Wer auf dieser Webseite landet, hat vermutlich Cachebox aus dem Google Playstore installiert. Im Geoclub Forum stehen Anwender und Entwickler mit Rat und Tat zur Seite. Die Programme haben alle die Zertifizierung als autorisierte Entwickler für Geocaching Apps von Groundspeak.
+
 ![Geocaching_Authorized_Developer](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/Geocaching_Authorized_Developer.png)
 
 Daher sind einige Onlinefunktionen nur mit einer Premiummitgliedschaft sinnvoll einsetzbar.
