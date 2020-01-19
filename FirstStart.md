@@ -1,8 +1,10 @@
 # First Start / Erster Start
 
 Showing the screens at first click onto one of the bottom buttons.
+Screen elements: Quickbuttons, Slider, Views, Mainbuttons, Systembuttons
 
 So sieht die Anzeige beim ersten Klick auf die unteren Schaltflächen aus.
+Bildschirmelemente: Schnellstartschaltflächen, Schiebeschaltfläche, Anzeige, Hauptschaltflächen, Systemschaltflächen
 
 ![Erster-Start-1](https://github.com/Ging-Buh/cachebox/blob/master/Doku/images/Erster-Start-1.jpg)
 The rightmost bottom button is automatically selected.
