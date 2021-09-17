@@ -4,6 +4,7 @@ Wir sind ein paar Geocacher, die eine weitere App zum Geocachen erstellt haben. 
 Schreiben Sie uns über das Forum https://geoclub.de/forum/viewforum.php?f=114
 # ÜBER DIESE DATENSCHUTZERKLÄRUNG
 Unsere App erfasst keine personenbezogenen Daten.
+Wir verwenden Standortdaten, damit Sie Geocaches finden können.
 Aber siehe https://www.geocaching.com/account/documents/privacypolicy
 
 ### Auf English
