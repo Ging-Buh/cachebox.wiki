@@ -5,3 +5,6 @@ Schreiben Sie uns über das Forum https://geoclub.de/forum/viewforum.php?f=114
 # ÜBER DIESE DATENSCHUTZERKLÄRUNG
 Unsere App erfasst keine personenbezogenen Daten.
 Aber siehe https://www.geocaching.com/account/documents/privacypolicy
+
+### Auf English
+https://github.com/Ging-Buh/cachebox/wiki/PRIVACY-POLICY
