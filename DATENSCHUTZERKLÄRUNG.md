@@ -7,5 +7,5 @@ Unsere App erfasst keine personenbezogenen Daten.
 Wir verwenden Standortdaten, damit Sie Geocaches finden können.
 Aber siehe https://www.geocaching.com/account/documents/privacypolicy
 
-### Auf English
+### In English
 https://github.com/Ging-Buh/cachebox/wiki/PRIVACY-POLICY
