@@ -7,4 +7,5 @@
 ### [[Import|Import#Import]]
 ### [[Offline Map|Offline Map]]
 ### [[A cachefind|Logging]] / [[Ein Cachefund|Loggen]]
+### [[PRIVACY POLICY]] / [[DATENSCHUTZERKLÄRUNG]]
 
