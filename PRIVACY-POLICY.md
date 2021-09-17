@@ -5,3 +5,5 @@ Write to us via the forum https://geoclub.de/forum/viewforum.php?f=114
 # ABOUT THIS PRIVACY POLICY
 Our app does not collect any personal data.
 But see https://www.geocaching.com/account/documents/privacypolicy
+### In German
+https://github.com/Ging-Buh/cachebox/wiki/DATENSCHUTZERKL%C3%84RUNG
