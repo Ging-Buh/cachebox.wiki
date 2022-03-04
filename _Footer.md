@@ -1,1 +1,1 @@
-[Hilfe gibts auch im Geoclub](http://geoclub.de/forum/viewforum.php?f=114&sid=86921e152127f9341dc1dfe9f1227c14) und in der  [Facebook CacheBox Gruppe](https://www.facebook.com/groups/478452772830476/)
+[Hilfe gibts auch im Geoclub](http://geoclub.de/forum/viewforum.php?f=114) und in der  [Facebook CacheBox Gruppe](https://www.facebook.com/groups/478452772830476/)
