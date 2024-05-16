@@ -9,3 +9,6 @@
 ### [[A cachefind|Logging]] / [[Ein Cachefund|Loggen]]
 ### [[PRIVACY POLICY]] / [[DATENSCHUTZERKLÄRUNG]]
 
+
+https://github.com/Ging-Buh/cachebox/assets/6124739/9fd7d50b-3bbe-416f-af1b-82cf4a6cc74f
+
